@@ -1,0 +1,27 @@
+[
+  {
+    "id": "f1",
+    "question": "What is your return policy?",
+    "answer": "We accept returns within 30 days with the original receipt and unused condition."
+  },
+  {
+    "id": "f2",
+    "question": "Do you offer custom engraving?",
+    "answer": "Yes, custom engraving is available on most gold and silver jewelry for an additional charge."
+  },
+  {
+    "id": "f3",
+    "question": "Do your products come with a warranty?",
+    "answer": "Yes, all jewelry comes with a one-year manufacturing warranty."
+  },
+  {
+    "id": "f4",
+    "question": "How long does shipping take?",
+    "answer": "Standard shipping takes 3 to 5 business days."
+  },
+  {
+    "id": "f5",
+    "question": "What are your store opening hours?",
+    "answer": "Our store is open Monday to Saturday from 10:00 AM to 8:00 PM."
+  }
+]

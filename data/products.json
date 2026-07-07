@@ -1,0 +1,113 @@
+[
+ {
+    "id": "p1",
+    "name": "Diamond Engagement Ring",
+    "category": "Ring",
+    "description": "Elegant 18k gold engagement ring with a brilliant-cut diamond, perfect for proposals and special occasions.",
+    "material": "18k Gold",
+    "gemstone": "Diamond",
+    "color": "Gold",
+    "price": 1200,
+    "stock": 5
+  },
+  {
+    "id": "p2",
+    "name": "Silver Tennis Bracelet",
+    "category": "Bracelet",
+    "description": "Beautiful sterling silver tennis bracelet featuring sparkling cubic zirconia stones, ideal for weddings and formal events.",
+    "material": "Sterling Silver",
+    "gemstone": "Cubic Zirconia",
+    "color": "Silver",
+    "price": 450,
+    "stock": 12
+  },
+  {
+    "id": "p3",
+    "name": "silver minimal Ring",
+    "category": "Ring",
+    "description": "Elegant silver minimal ring with a brilliant-cut diamond, perfect for daily wear, college and school.",
+    "material": "stainless steel",
+    "gemstone": "Diamond",
+    "color": "Silver",
+    "price": 500,
+    "stock": 12
+  },
+  {
+    "id": "p4",
+    "name": "silver minimal nacklace",
+    "category": "Nacklace",
+    "description": "Elegant silver minimal nacklace with a brilliant-cut diamond, perfect for daily wear, college and school.",
+    "material": "stainless steel",
+    "gemstone": "Diamond",
+    "color": "Silver",
+    "price": 700,
+    "stock": 15
+  },
+  {
+    "id": "p5",
+    "name": "black minimal Ring",
+    "category": "Ring",
+    "description": "Elegant black minimal ring with a brilliant-cut diamond, perfect for daily wear, college and school.",
+    "material": "stainless steel",
+    "gemstone": "Diamond",
+    "color": "Black",
+    "price": 600,
+    "stock": 12
+  },
+  {
+    "id": "p6",
+    "name": "black minimal bracellet",
+    "category": "Bracelet",
+    "description": "Elegant black minimal bracelet with a brilliant-cut diamond, perfect for daily wear, college and school.",
+    "material": "stainless steel",
+    "gemstone": "Diamond",
+    "color": "Black",
+    "price": 800,
+    "stock": 12
+  },
+  {
+    "id": "p7",
+    "name": "silver minimal nacklace",
+    "category": "Nacklace",
+    "description": "Elegant silver minimal nacklace with a brilliant-cut diamond, perfect for daily wear, college and school.",
+    "material": "stainless steel",
+    "gemstone": "Diamond",
+    "color": "Silver",
+    "price": 800,
+    "stock": 12
+  },
+  {
+    "id": "p8",
+    "name": "black minimal nacklace",
+    "category": "Nacklace",
+    "description": "Elegant black minimal nacklace with a brilliant-cut diamond, perfect for daily wear, college and school.",
+    "material": "stainless steel",
+    "gemstone": "Diamond",
+    "color": "Black",
+    "price": 900,
+    "stock": 12
+  },
+  {
+    "id": "p9",
+    "name": "gold minimal bracellet",
+    "category": "Bracelet",
+    "description": "Elegant gold minimal bracelet with a brilliant-cut diamond, perfect for propsal and wedding.",
+    "material": "stainless steel",
+    "gemstone": "Diamond",
+    "color": "Gold",
+    "price": 1300,
+    "stock": 12
+  },
+  {
+    "id": "p10",
+    "name": "Diamond Engagement bracellet",
+    "category": "Bracelet",
+    "description": "Elegant gold minimal bracelet with a brilliant-cut diamond, perfect for propsal and wedding.",
+    "material": "stainless steel",
+    "gemstone": "Diamond",
+    "color": "Gold",
+    "price": 8100,
+    "stock": 4
+  }
+
+]
